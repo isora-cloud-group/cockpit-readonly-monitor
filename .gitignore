@@ -1,0 +1,25 @@
+# ==============================================================================
+# COCKPIT-READONLY-MONITOR — Git Ignore Rules
+# ==============================================================================
+
+# --- 1. Secrets & Credentials ---
+.env
+.env.*
+!.env.example
+*.secret
+*.key
+*.pem
+*.crt
+
+# --- 2. Local Audits & Operational Artifacts ---
+AUDITORIA*.md
+AUDIT*.md
+*.log
+*.bak
+*.tmp
+
+# --- 3. OS & Editor Metadata ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
