@@ -70,6 +70,7 @@ apt-get install -y --reinstall --no-install-recommends \
     cockpit-bridge \
     cockpit-system \
     cockpit-packagekit \
+    cockpit-pcp \
     pcp
 
 chmod 755 /bin/bash

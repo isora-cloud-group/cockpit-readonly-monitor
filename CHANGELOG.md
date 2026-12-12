@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.1] - 2026-12-11
+
+### Fixed
+- Added missing `cockpit-pcp` package to `setup-cockpit.sh` so Cockpit historical metrics integrate with `pmcd` and `pmlogger` under `--no-install-recommends`.
+
+---
+
 ## [1.0.0] - 2026-12-11
 
 ### Added
