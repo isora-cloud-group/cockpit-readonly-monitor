@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [1.0.2] - 2026-12-11
+
+### Fixed
+- Added `python3-pcp` to `setup-cockpit.sh` so modern `cockpit-bridge` (>= 326/360, where `cockpit-pcp` was merged into `cockpit-bridge` with `Suggests: python3-pcp`) can read PCP metrics and `pmlogger` archives.
+
+---
+
 ## [1.0.1] - 2026-12-11
 
 ### Fixed

@@ -54,7 +54,7 @@ During execution, the script will:
 1. List all detected IPv4 interfaces on the host (without CIDR masks).
 2. Prompt for the **private IPv4 address** (e.g., `10.255.254.3`). Any trailing `/XX` or spaces are automatically stripped.
 3. Prompt for the **listening port** (press `Enter` for default `9090`, or specify `1–65535`).
-4. Install `openssl`, `unattended-upgrades`, `cockpit-ws`, `cockpit-bridge`, `cockpit-system`, `cockpit-packagekit`, `cockpit-pcp`, and `pcp`.
+4. Install `openssl`, `unattended-upgrades`, `cockpit-ws`, `cockpit-bridge`, `cockpit-system`, `cockpit-packagekit`, `cockpit-pcp`, `python3-pcp`, and `pcp`.
 5. Enable `pmcd` and `pmlogger` for historical metrics.
 6. Configure `unattended-upgrades` to refresh package lists without auto-installing updates.
 7. Create/update the `cockpit` user with a random 20-character password, remove `sudo`, add `systemd-journal` membership, and append `DenyUsers cockpit` to `/etc/ssh/sshd_config`.

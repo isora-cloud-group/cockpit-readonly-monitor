@@ -71,6 +71,7 @@ apt-get install -y --reinstall --no-install-recommends \
     cockpit-system \
     cockpit-packagekit \
     cockpit-pcp \
+    python3-pcp \
     pcp
 
 chmod 755 /bin/bash
